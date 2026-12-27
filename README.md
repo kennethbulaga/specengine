@@ -6,6 +6,8 @@
 
 Deterministic 3-tier PC budget solver and white-label quote storefront for local PC shops.
 
+**Live Demo:** [specengine.kennethbulaga.co](https://specengine.kennethbulaga.co/) · **Docs:** [/docs](https://specengine.kennethbulaga.co/docs) · **Need shop setup?** [kennethbulaga.co](https://kennethbulaga.co)
+
 Buyers answer three plain questions (workload, setup scope, and peso budget) to compare three compatible builds sourced strictly from in-stock Cash and SRP inventory, then export a shareable link and server-rendered Quote Card PNG to Messenger or Viber.
 
 ## Quickstart
@@ -25,7 +27,7 @@ Open [http://localhost:3000](http://localhost:3000).
 
 ## Try Your Own Shop Pricelist (No Code Required)
 
-Click **Upload Excel / CSV** on `/` or `/pricelist` (or download the **Sample CSV** first). The browser-side parser in [`src/lib/catalog-import.ts`](./src/lib/catalog-import.ts) reads single-sheet or multi-tab `.xlsx` workbooks (`read-excel-file`, lazy-loaded), CSVs, and JSON files—detecting common spreadsheet columns (`Item`, `Cash`, `SRP`, `Qty`), skipping leading title rows, inferring hardware compatibility specs from product names, and validating every row with Zod. Uploaded files stay local to your browser via `localStorage`.
+Click **Upload Excel / CSV** on `/builder` or `/pricelist` (or download the **Sample CSV** first). The browser-side parser in [`src/lib/catalog-import.ts`](./src/lib/catalog-import.ts) reads single-sheet or multi-tab `.xlsx` workbooks (`read-excel-file`, lazy-loaded), CSVs, and JSON files, detecting common spreadsheet columns (`Item`, `Cash`, `SRP`, `Qty`), skipping leading title rows, inferring hardware compatibility specs from product names, and validating every row with Zod. Uploaded files stay local to your browser via `localStorage`.
 
 ## Deterministic Engine
 
@@ -44,7 +46,7 @@ The default sample storefront (`Kenneth PC Shop`, 36 Philippine-market parts) is
 - [`src/data/stores/ph-demo.config.ts`](./src/data/stores/ph-demo.config.ts) — store name, `--primary` accent hex, branches, and contact channels
 - [`src/data/catalogs/ph-demo.catalog.ts`](./src/data/catalogs/ph-demo.catalog.ts) — Zod-validated Cash and SRP parts list
 
-To connect a database, Google Sheets export, or POS API later, feed any `CatalogPart[]` array validated by `CatalogSchema.parse(...)` directly into `generateThreeTiers()`.
+To connect a database, Google Sheets feed, WooCommerce/Shopify store, or POS API in production, feed any `CatalogPart[]` array validated by `CatalogSchema.parse(...)` directly into `src/engine/solver.ts` (see [Production Integration Paths](https://specengine.kennethbulaga.co/docs#production)). Non-technical shop owners can request done-for-you setup at [kennethbulaga.co](https://kennethbulaga.co).
 
 ## Verification
 
