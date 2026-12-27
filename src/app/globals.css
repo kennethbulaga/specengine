@@ -243,9 +243,15 @@
     overscroll-behavior: contain;
   }
 
-  /* Safe-area padding for notched headers, sticky bars, and drawer footers */
+  /* Safe-area padding for notched headers (standalone PWA only to avoid FB/Messenger IAB inset bug), sticky bars, and drawer footers */
   .safe-top {
-    padding-top: env(safe-area-inset-top, 0px);
+    padding-top: 0px;
+  }
+
+  @media (display-mode: standalone) {
+    .safe-top {
+      padding-top: env(safe-area-inset-top, 0px);
+    }
   }
 
   .safe-bottom {
