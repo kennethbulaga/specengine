@@ -6,7 +6,7 @@ export function BranchTrustStrip() {
     <footer className="border-t border-border bg-[#f5f5f7] text-muted-foreground">
       <div className="mx-auto max-w-5xl px-5 py-8 text-xs sm:px-6">
         <div className="flex flex-col justify-between gap-5 sm:flex-row sm:items-center">
-          <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
+          <div className="flex flex-wrap items-center gap-3">
             <Link
               href="/"
               className="inline-flex items-center gap-2 font-semibold text-foreground transition-colors hover:text-primary"
@@ -32,9 +32,7 @@ export function BranchTrustStrip() {
               </svg>
               SpecEngine
             </Link>
-            <span className="text-border" aria-hidden="true">
-              |
-            </span>
+            <span className="h-3.5 w-px bg-border" aria-hidden="true" />
             <span>Sample: {ACTIVE_STORE.name}</span>
           </div>
 
