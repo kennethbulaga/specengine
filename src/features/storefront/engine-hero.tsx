@@ -69,9 +69,44 @@ export function EngineHero() {
             ))}
           </dl>
 
-          {/* Asymmetric Lead Grid (1.35fr 1fr): Focal SpecEngine Quote Card vs. Quiet Friction Column */}
-          <div className="grid items-stretch gap-8 lg:grid-cols-[1.35fr_1fr]">
-            {/* Focal Product Card — two-layer Apple shadow, zero redundant 1px border, concentric inner radius */}
+          {/* Asymmetric Lead Grid (1fr 1.35fr): Before (Left) -> After Focal SpecEngine Card (Right) */}
+          <div className="grid items-stretch gap-8 lg:grid-cols-[1fr_1.35fr]">
+            {/* Before: Subordinate Context Column — Open Hairline Anchor */}
+            <div className="flex flex-col justify-between border-t-2 border-foreground pt-5 lg:py-2">
+              <div className="space-y-4">
+                <div className="flex items-center justify-between gap-2">
+                  <span className="text-xs font-semibold text-foreground">
+                    Manual Messenger quoting
+                  </span>
+                  <span className="inline-flex items-center gap-1 text-xs text-muted-foreground">
+                    <Clock className="size-3.5" weight="duotone" aria-hidden="true" />
+                    Slow back-and-forth
+                  </span>
+                </div>
+
+                <div className="space-y-2.5 text-sm">
+                  <div className="ml-auto max-w-[88%] rounded-2xl rounded-br-sm bg-foreground px-3.5 py-2 text-background">
+                    Boss pa-quote 35k gaming pc, yung kaya Valorant &amp; GTA V
+                  </div>
+                  <div className="max-w-[88%] rounded-2xl rounded-bl-sm bg-background px-3.5 py-2 text-foreground">
+                    Wait sir check ko muna pricelist natin, system unit lang po
+                    ba?
+                  </div>
+                  <div className="ml-auto max-w-[88%] rounded-2xl rounded-br-sm bg-foreground px-3.5 py-2 text-background">
+                    Yes po, pwede ba RTX 4060 tapos may Wi-Fi?
+                  </div>
+                  <div className="max-w-[88%] rounded-2xl rounded-bl-sm bg-background px-3.5 py-2 text-foreground">
+                    Out of stock yung B550 Wi-Fi sir, check ko ibang board...
+                  </div>
+                </div>
+              </div>
+
+              <p className="mt-6 border-t border-border pt-4 text-xs text-muted-foreground">
+                Seen 2h ago · Buyer messaged other shops while waiting
+              </p>
+            </div>
+
+            {/* After: Focal Product Card — two-layer Apple shadow, zero redundant 1px border, concentric inner radius */}
             <div className="flex flex-col justify-between rounded-[24px] bg-background p-6 shadow-[0_2px_6px_rgba(0,0,0,0.04),0_16px_40px_rgba(0,0,0,0.07)] sm:p-8">
               <div className="space-y-5">
                 <div className="flex flex-wrap items-center justify-between gap-2">
@@ -144,41 +179,6 @@ export function EngineHero() {
                   <CaretRight className="size-3.5" weight="bold" aria-hidden="true" />
                 </Link>
               </div>
-            </div>
-
-            {/* Subordinate Context Column — Open Hairline Anchor (no competing white box) */}
-            <div className="flex flex-col justify-between border-t-2 border-foreground pt-5 lg:py-2">
-              <div className="space-y-4">
-                <div className="flex items-center justify-between gap-2">
-                  <span className="text-xs font-semibold text-foreground">
-                    Manual Messenger quoting
-                  </span>
-                  <span className="inline-flex items-center gap-1 text-xs text-muted-foreground">
-                    <Clock className="size-3.5" weight="duotone" aria-hidden="true" />
-                    Slow back-and-forth
-                  </span>
-                </div>
-
-                <div className="space-y-2.5 text-sm">
-                  <div className="ml-auto max-w-[88%] rounded-2xl rounded-br-sm bg-foreground px-3.5 py-2 text-background">
-                    Boss pa-quote 35k gaming pc, yung kaya Valorant &amp; GTA V
-                  </div>
-                  <div className="max-w-[88%] rounded-2xl rounded-bl-sm bg-background px-3.5 py-2 text-foreground">
-                    Wait sir check ko muna pricelist natin, system unit lang po
-                    ba?
-                  </div>
-                  <div className="ml-auto max-w-[88%] rounded-2xl rounded-br-sm bg-foreground px-3.5 py-2 text-background">
-                    Yes po, pwede ba RTX 4060 tapos may Wi-Fi?
-                  </div>
-                  <div className="max-w-[88%] rounded-2xl rounded-bl-sm bg-background px-3.5 py-2 text-foreground">
-                    Out of stock yung B550 Wi-Fi sir, check ko ibang board...
-                  </div>
-                </div>
-              </div>
-
-              <p className="mt-6 border-t border-border pt-4 text-xs text-muted-foreground">
-                Seen 2h ago · Buyer messaged other shops while waiting
-              </p>
             </div>
           </div>
         </div>
