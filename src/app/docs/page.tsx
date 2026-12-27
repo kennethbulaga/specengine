@@ -135,7 +135,7 @@ export default function DocsPage() {
                   Local Philippine PC shops lose leads in Facebook Messenger
                   every day. A buyer messages{" "}
                   <span className="font-medium text-foreground">
-                    &ldquo;boss pa-quote 60k gaming&rdquo;
+                    &ldquo;boss pa-quote 68k gaming&rdquo;
                   </span>
                   , waits while staff check a spreadsheet, asks for an
                   out-of-stock Wi-Fi board, and messages another shop before a

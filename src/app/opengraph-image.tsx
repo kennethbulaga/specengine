@@ -7,9 +7,9 @@ export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
 const SPEC_ROWS = [
-  { label: "Processor", value: "Intel Core i5-12400F" },
+  { label: "Processor", value: "AMD Ryzen 5 5600 + AK400" },
+  { label: "Board & Wi-Fi", value: "Asus B550M-A WiFi II" },
   { label: "Graphics", value: "RTX 5060 8GB GDDR7" },
-  { label: "Memory & SSD", value: "16GB DDR4 · 500GB NVMe" },
   { label: "Readiness", value: "144+ FPS · 1080p High", highlight: true },
 ] as const;
 
@@ -179,7 +179,7 @@ export default function OpenGraphImage() {
                 color: "#1D1D1F",
               }}
             >
-              ₱64,530
+              ₱67,585
             </div>
             <div
               style={{
@@ -282,7 +282,7 @@ export default function OpenGraphImage() {
               }}
             >
               <div>Best Value</div>
-              <div style={{ fontWeight: 600 }}>₱64,530</div>
+              <div style={{ fontWeight: 600 }}>₱67,585</div>
             </div>
           </div>
         </div>

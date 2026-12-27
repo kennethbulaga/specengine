@@ -21,7 +21,7 @@ export function EngineHero() {
         <div className="mx-auto max-w-5xl px-5 pt-16 pb-16 sm:px-6 sm:pt-24 sm:pb-24">
           <div className="mx-auto max-w-3xl space-y-6 text-center">
             <h1 className="font-heading text-[clamp(2.35rem,5.8vw,4.25rem)] font-semibold tracking-[-0.035em] leading-[1.04] text-foreground text-balance">
-              Turn &ldquo;pa-quote 60k&rdquo; chats into ready-to-build orders.
+              Turn &ldquo;pa-quote 68k&rdquo; chats into ready-to-build orders.
             </h1>
 
             <p className="mx-auto max-w-2xl text-base leading-[1.6] text-muted-foreground sm:text-[21px] sm:leading-[1.48]">
@@ -86,7 +86,7 @@ export function EngineHero() {
 
                 <div className="space-y-2.5 text-sm">
                   <div className="ml-auto max-w-[88%] rounded-2xl rounded-br-sm bg-foreground px-3.5 py-2 text-background">
-                    Boss pa-quote 60k gaming pc, yung kaya Valorant &amp; GTA 6
+                    Boss pa-quote 68k gaming pc, yung kaya Valorant &amp; Cyberpunk
                   </div>
                   <div className="max-w-[88%] rounded-2xl rounded-bl-sm bg-background px-3.5 py-2 text-foreground">
                     Wait sir check ko muna pricelist natin, system unit lang po
@@ -127,7 +127,7 @@ export function EngineHero() {
                         {ACTIVE_STORE.name} · Best Value
                       </div>
                       <div className="mt-0.5 font-heading text-3xl font-semibold tracking-[-0.03em] text-foreground tabular-nums">
-                        ₱64,530
+                        ₱67,585
                         <span className="ml-2 text-xs font-normal text-muted-foreground">
                           CASH
                         </span>
@@ -142,7 +142,13 @@ export function EngineHero() {
                     <div className="flex items-center justify-between gap-3 py-2">
                       <dt className="text-muted-foreground">Processor</dt>
                       <dd className="font-semibold text-foreground">
-                        Intel Core i5-12400F
+                        AMD Ryzen 5 5600 + AK400
+                      </dd>
+                    </div>
+                    <div className="flex items-center justify-between gap-3 py-2">
+                      <dt className="text-muted-foreground">Board &amp; Wi-Fi</dt>
+                      <dd className="font-semibold text-foreground">
+                        Asus B550M-A WiFi II (Built-in)
                       </dd>
                     </div>
                     <div className="flex items-center justify-between gap-3 py-2">
