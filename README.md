@@ -55,7 +55,7 @@ pnpm exec tsc --noEmit && pnpm test
 pnpm build
 ```
 
-The Vitest suite runs 30 tests across `solver.test.ts` (including a 243-case ₱15,000–₱80,000 budget sweep), `capabilities.test.ts`, and `catalog-import.test.ts`.
+The Vitest suite runs 30 tests across `solver.test.ts` (including a 225-case ₱20,000–₱140,000 budget sweep), `capabilities.test.ts`, and `catalog-import.test.ts`.
 
 ## Deployment
 

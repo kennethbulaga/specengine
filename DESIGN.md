@@ -39,7 +39,7 @@
 
 - **Typeface:** [`Allo`](https://allo.joshpuckett.me/) (`allo-font`, OFL-1.1 variable font with optical sizing) with `-apple-system, BlinkMacSystemFont, "SF Pro Display", system-ui, sans-serif` fallback.
 - **Weight Discipline (`400 / 600`):** `600` for headings, totals, part names, and CTAs; `400` for body copy and specs.
-- **Tracking & Numerics:** `-0.035em` on hero display headlines, `-0.025em` on section titles, and mandatory `tabular-nums` on every peso price (`₱38,850`), delta (`+₱1,200`), wattage (`300W / 650W`), and percentage.
+- **Tracking & Numerics:** `-0.035em` on hero display headlines, `-0.025em` on section titles, and mandatory `tabular-nums` on every peso price (`₱64,530`), delta (`+₱1,200`), wattage (`300W / 650W`), and percentage.
 - **Icon Set:** `@phosphor-icons/react` (`@phosphor-icons/react/dist/ssr` in Server Components) with `weight="duotone"` for feature icons, `weight="fill"` for status indicators, and `weight="bold"` for chevrons and arrows.
 
 ---

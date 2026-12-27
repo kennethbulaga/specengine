@@ -319,7 +319,7 @@ export default function DocsPage() {
                   </div>
                   <div className="space-y-1 py-4">
                     <dt className="font-heading text-sm font-semibold text-foreground">
-                      Strict monotonicity and 243-case invariant suite
+                      Strict monotonicity and 225-case invariant suite
                     </dt>
                     <dd className="text-sm leading-[1.65] text-muted-foreground">
                       Every normal budget guarantees distinct part sets with{" "}
@@ -330,7 +330,7 @@ export default function DocsPage() {
                       <code className="font-mono text-xs text-foreground">
                         score(1) &lt;= score(2) &lt; score(3)
                       </code>
-                      , verified across ₱15,000–₱80,000 in ₱2,500 steps × 3
+                      , verified across ₱20,000–₱140,000 in ₱5,000 steps × 3
                       scopes × 3 use cases in{" "}
                       <code className="font-mono text-xs text-foreground">
                         src/engine/solver.test.ts

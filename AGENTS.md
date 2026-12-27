@@ -22,7 +22,7 @@ src/
 │   ├── scoring.ts               # Nested CES / Cobb-Douglas utility + normalized weights + monitorTier
 │   ├── solver.ts                # Exact Stage-2 Pareto convolution + Kneedle + TOPSIS (WeakMap cached)
 │   ├── capabilities.ts          # Plain-English readiness & compatible 1-tap Quick Upgrades
-│   └── *.test.ts                # Vitest unit tests + ₱15k–₱80k 243-case budget-sweep invariant suite
+│   └── *.test.ts                # Vitest unit tests + ₱20k–₱140k 225-case budget-sweep invariant suite
 ├── features/                    # Co-located feature UI + feature-local helpers
 │   ├── budget-builder/          # 3-step guided onboarding, controls, 3-tier cards, split bar
 │   ├── customize-drawer/        # 2-mode Quick Upgrades + 10-slot swapper, delta pricing, ghost filtering
