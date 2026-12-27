@@ -630,6 +630,20 @@ export default function DocsPage() {
                     </dd>
                   </div>
                 </dl>
+
+                <p className="text-sm leading-[1.65] text-muted-foreground">
+                  Running a PC shop without a developer? Send your Excel or
+                  Google Sheets pricelist and branding via{" "}
+                  <a
+                    href="https://kennethbulaga.co"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="font-medium text-primary hover:underline"
+                  >
+                    kennethbulaga.co
+                  </a>{" "}
+                  for done-for-you setup.
+                </p>
               </section>
             </article>
 

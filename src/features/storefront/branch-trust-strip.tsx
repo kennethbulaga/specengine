@@ -32,12 +32,14 @@ export function BranchTrustStrip() {
             </span>
           </span>
           <span>·</span>
-          <span>
-            Configure in{" "}
-            <code className="font-mono text-foreground">
-              src/config/active-store.ts
-            </code>
-          </span>
+          <a
+            href="https://kennethbulaga.co"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-medium text-primary transition-colors hover:underline"
+          >
+            Need shop setup?
+          </a>
         </p>
 
         <nav
