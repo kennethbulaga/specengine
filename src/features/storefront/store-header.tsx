@@ -38,15 +38,15 @@ export function StoreHeader() {
   return (
     <header
       className={cn(
-        "sticky top-0 z-40 bg-background text-foreground transition-[border-color] duration-150",
+        "safe-top sticky top-0 z-40 bg-background text-foreground transition-[border-color] duration-150",
         scrolled ? "border-b border-border" : "border-b border-transparent",
       )}
     >
-      <div className="mx-auto flex h-12 max-w-5xl items-center justify-between gap-4 px-5 sm:px-6">
+      <div className="mx-auto flex h-12 max-w-5xl items-center justify-between gap-3 px-4 sm:gap-4 sm:px-6">
         <Link
           href="/"
           aria-label="SpecEngine home"
-          className="inline-flex items-center gap-2 rounded-md font-heading text-sm font-semibold tracking-[-0.02em] text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+          className="pressable inline-flex min-h-11 items-center gap-2 rounded-md font-heading text-sm font-semibold tracking-[-0.02em] text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
         >
           <SpecEngineMark />
           <span>SpecEngine</span>
@@ -54,13 +54,13 @@ export function StoreHeader() {
 
         <nav
           aria-label="Primary navigation"
-          className="flex shrink-0 items-center gap-6 text-xs"
+          className="flex shrink-0 items-center gap-4 text-xs sm:gap-6"
         >
           <Link
             href="/builder"
             aria-current={isBuilder ? "page" : undefined}
             className={cn(
-              "pressable py-2 font-medium transition-colors",
+              "pressable inline-flex min-h-11 items-center font-medium transition-colors",
               isBuilder
                 ? "text-foreground"
                 : "text-muted-foreground hover:text-foreground",
@@ -72,7 +72,7 @@ export function StoreHeader() {
             href="/pricelist"
             aria-current={isPricelist ? "page" : undefined}
             className={cn(
-              "pressable py-2 font-medium transition-colors",
+              "pressable inline-flex min-h-11 items-center font-medium transition-colors",
               isPricelist
                 ? "text-foreground"
                 : "text-muted-foreground hover:text-foreground",
@@ -84,7 +84,7 @@ export function StoreHeader() {
             href="/docs"
             aria-current={isDocs ? "page" : undefined}
             className={cn(
-              "pressable py-2 font-medium transition-colors",
+              "pressable inline-flex min-h-11 items-center font-medium transition-colors",
               isDocs
                 ? "text-foreground"
                 : "text-muted-foreground hover:text-foreground",

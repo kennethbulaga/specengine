@@ -332,7 +332,7 @@ export function BudgetBuilderClient() {
               <button
                 type="button"
                 onClick={() => setControlsExpanded((prev) => !prev)}
-                className="pressable inline-flex min-h-8 items-center gap-1.5 rounded-full border border-border bg-background px-3.5 py-1.5 text-xs font-semibold text-foreground hover:bg-[#f5f5f7]"
+                className="pressable inline-flex min-h-10 items-center gap-1.5 rounded-full border border-border bg-background px-3.5 py-1.5 text-xs font-semibold text-foreground hover:bg-[#f5f5f7]"
               >
                 <Faders className="size-3.5 text-primary" weight="bold" aria-hidden="true" />
                 {controlsExpanded ? "Hide filters" : "Edit budget & goal"}
@@ -343,7 +343,7 @@ export function BudgetBuilderClient() {
                   setOnboardingDone(false);
                   if (readyParam) void setReadyParam(null);
                 }}
-                className="pressable text-xs font-medium text-muted-foreground hover:text-foreground"
+                className="pressable inline-flex min-h-10 items-center px-2 text-xs font-medium text-muted-foreground hover:text-foreground"
               >
                 Restart guide
               </button>

@@ -12,10 +12,8 @@ export const viewport: Viewport = {
   initialScale: 1,
   viewportFit: "cover",
   interactiveWidget: "resizes-content",
-  themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#FFFFFF" },
-    { media: "(prefers-color-scheme: dark)", color: "#1D1D1F" },
-  ],
+  colorScheme: "light",
+  themeColor: "#FFFFFF",
 };
 
 const DEFAULT_TITLE = "SpecEngine | Deterministic PC Quote Engine";

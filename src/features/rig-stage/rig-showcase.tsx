@@ -141,17 +141,17 @@ export function RigShowcase({
             key={item.slot}
             type="button"
             onClick={() => onCustomizeSlot(item.slot)}
-            className="pressable group flex w-full min-w-0 items-center justify-between gap-2 overflow-hidden pt-3 pb-1 text-left sm:flex-col sm:items-start sm:px-4 sm:first:pl-0 sm:last:pr-0"
+            className="pressable group flex min-h-11 w-full min-w-0 items-center justify-between gap-3 overflow-hidden py-2.5 text-left sm:flex-col sm:items-start sm:justify-start sm:gap-1 sm:px-4 sm:pt-3 sm:pb-1 sm:first:pl-0 sm:last:pr-0"
           >
-            <span className="text-[11px] font-medium text-muted-foreground">
+            <span className="shrink-0 text-[11px] font-medium text-muted-foreground">
               {item.label}
             </span>
-            <span className="flex w-full min-w-0 items-center gap-0.5 text-sm font-semibold text-foreground group-hover:text-primary">
+            <span className="flex min-w-0 items-center justify-end gap-0.5 text-sm font-semibold text-foreground group-hover:text-primary sm:w-full sm:justify-start">
               <span className="truncate" title={item.value}>
                 {item.value}
               </span>
               <CaretRight
-                className="size-3.5 shrink-0 text-primary opacity-0 transition-opacity duration-150 group-hover:opacity-100"
+                className="size-3.5 shrink-0 text-primary opacity-60 transition-opacity duration-150 sm:opacity-0 sm:group-hover:opacity-100"
                 weight="bold"
                 aria-hidden="true"
               />

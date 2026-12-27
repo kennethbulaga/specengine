@@ -622,13 +622,13 @@ export function CustomizeDrawer({
       showSwipeHandle
     >
       <DrawerContent className="mx-auto w-full rounded-t-3xl bg-background [--drawer-content-max-height:88dvh]">
-        <DrawerHeader className="border-b border-border px-5 pb-4 text-left">
+        <DrawerHeader className="border-b border-border px-5 pb-4 text-left group-data-[swipe-axis=y]/drawer-popup:text-left">
           <div className="flex items-start justify-between gap-3">
-            <div>
+            <div className="min-w-0 text-left">
               <DrawerTitle className="text-lg font-semibold tracking-[-0.02em]">
                 Customize Build
               </DrawerTitle>
-              <DrawerDescription className="text-xs text-muted-foreground">
+              <DrawerDescription className="text-xs text-pretty text-muted-foreground">
                 1-tap Quick Upgrades or full 10-slot part swapping.
               </DrawerDescription>
             </div>
@@ -656,7 +656,7 @@ export function CustomizeDrawer({
               <div
                 role="tablist"
                 aria-label="Component slots"
-                className="no-scrollbar mt-3 flex gap-1.5 overflow-x-auto pb-1"
+                className="no-scrollbar mt-3 flex touch-pan-x gap-1.5 overflow-x-auto overscroll-x-contain pb-1"
               >
                 {DISPLAY_SLOT_ORDER.map((slot) => {
                   const active = activeSlot === slot;
@@ -669,7 +669,7 @@ export function CustomizeDrawer({
                       aria-selected={active}
                       onClick={() => selectSlot(slot)}
                       className={cn(
-                        "pressable relative inline-flex min-h-9 shrink-0 items-center gap-1.5 rounded-full px-3 text-xs font-semibold",
+                        "pressable relative inline-flex min-h-10 shrink-0 items-center gap-1.5 rounded-full px-3 text-xs font-semibold",
                         active
                           ? "bg-primary text-primary-foreground"
                           : hasConflict
@@ -699,7 +699,7 @@ export function CustomizeDrawer({
           {tab === "quick" ? quickUpgradesList : radioList}
         </div>
 
-        <DrawerFooter className="safe-bottom border-t border-border bg-background px-5 py-3.5">
+        <DrawerFooter className="border-t border-border bg-background px-5 pt-3.5 pb-[calc(0.875rem+env(safe-area-inset-bottom,0px))]">
           <div className="flex items-center justify-between gap-3">
             <div>
               <div className="text-xs text-muted-foreground">

@@ -111,11 +111,13 @@ export function PricelistClient() {
               <input
                 type="search"
                 enterKeyHint="search"
+                autoCapitalize="none"
+                autoCorrect="off"
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
                 placeholder="Search Ryzen, RTX 5060, DDR5, 1TB NVMe..."
                 aria-label="Search parts"
-                className="h-11 w-full rounded-full border border-input bg-[#f5f5f7] pr-10 pl-10 text-sm text-foreground outline-none transition-colors focus-visible:border-ring focus-visible:bg-background focus-visible:ring-2 focus-visible:ring-ring/25"
+                className="h-11 w-full rounded-full border border-input bg-[#f5f5f7] pr-10 pl-10 text-base text-foreground outline-none transition-colors focus-visible:border-ring focus-visible:bg-background focus-visible:ring-2 focus-visible:ring-ring/25 sm:text-sm"
               />
               {query && (
                 <button
@@ -139,7 +141,7 @@ export function PricelistClient() {
                 aria-label="Sort parts"
                 value={sortMode}
                 onChange={(e) => setSortMode(e.target.value as SortMode)}
-                className="h-11 max-h-11 rounded-full border border-input bg-background px-4 py-2 text-sm font-semibold text-foreground outline-none focus-visible:border-ring"
+                className="h-11 max-h-11 rounded-full border border-input bg-background px-4 py-2 text-base font-semibold text-foreground outline-none focus-visible:border-ring sm:text-sm"
               >
                 <option value="price_asc">Price: Low to High</option>
                 <option value="price_desc">Price: High to Low</option>
@@ -153,7 +155,7 @@ export function PricelistClient() {
               type="button"
               onClick={() => setCategory("all")}
               className={cn(
-                "pressable min-h-9 shrink-0 rounded-full px-3.5 text-xs font-semibold transition-colors",
+                "pressable min-h-10 shrink-0 rounded-full px-3.5 text-xs font-semibold transition-colors sm:min-h-9",
                 category === "all"
                   ? "bg-foreground text-background"
                   : "bg-[#f5f5f7] text-foreground hover:bg-black/[0.08]",
@@ -167,7 +169,7 @@ export function PricelistClient() {
                 type="button"
                 onClick={() => setCategory(slot)}
                 className={cn(
-                  "pressable min-h-9 shrink-0 rounded-full px-3.5 text-xs font-semibold transition-colors",
+                  "pressable min-h-10 shrink-0 rounded-full px-3.5 text-xs font-semibold transition-colors sm:min-h-9",
                   category === slot
                     ? "bg-foreground text-background"
                     : "bg-[#f5f5f7] text-foreground hover:bg-black/[0.08]",

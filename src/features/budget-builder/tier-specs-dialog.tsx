@@ -51,7 +51,7 @@ export function TierSpecsDialog({
     <Dialog open={Boolean(tier)} onOpenChange={(open) => !open && onClose()}>
       <DialogContent
         showCloseButton={false}
-        className="flex max-h-[88dvh] w-full max-w-2xl flex-col gap-0 overflow-hidden rounded-[24px] bg-background p-0 shadow-[0_24px_80px_rgba(0,0,0,0.2)] sm:max-w-2xl"
+        className="flex max-h-[88dvh] w-full max-w-[calc(100%-2rem)] flex-col gap-0 overflow-hidden rounded-[24px] bg-background p-0 shadow-[0_24px_80px_rgba(0,0,0,0.2)] sm:max-w-2xl"
       >
         {/* Header */}
         <div className="flex items-start justify-between gap-4 border-b border-border px-6 py-5">

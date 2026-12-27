@@ -149,8 +149,8 @@ export function QuoteExportDialog({
 
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
-      <DialogContent className="sheet-scroll max-h-[90dvh] rounded-3xl bg-card p-6 sm:max-w-lg">
-        <DialogHeader>
+      <DialogContent className="sheet-scroll max-h-[90dvh] rounded-3xl bg-card p-5 sm:max-w-lg sm:p-6">
+        <DialogHeader className="pr-9">
           <DialogTitle className="text-xl font-semibold tracking-[-0.02em]">
             Send or Save Quote
           </DialogTitle>
@@ -159,34 +159,34 @@ export function QuoteExportDialog({
           </DialogDescription>
         </DialogHeader>
 
-        <div className="space-y-3 pt-1">
+        <div className="min-w-0 space-y-3 pt-1">
           {/* Primary Copy-First Handoff CTAs */}
           <button
             type="button"
             onClick={handleMessenger}
-            className="pressable inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-full bg-primary px-5 text-sm font-semibold text-primary-foreground hover:bg-primary/90"
+            className="pressable inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-full bg-primary px-4 text-sm font-semibold text-primary-foreground hover:bg-primary/90 sm:px-5"
           >
-            <PaperPlaneTilt className="size-4" weight="fill" aria-hidden="true" />
-            Copy & Send to Messenger
+            <PaperPlaneTilt className="size-4 shrink-0" weight="fill" aria-hidden="true" />
+            <span className="truncate">Copy &amp; Send to Messenger</span>
           </button>
 
           <div className="grid grid-cols-2 gap-2">
             <button
               type="button"
               onClick={handleViber}
-              className="pressable inline-flex min-h-11 items-center justify-center gap-1.5 rounded-full border border-border bg-background px-3 text-sm font-semibold text-foreground hover:bg-muted"
+              className="pressable inline-flex min-h-11 min-w-0 items-center justify-center gap-1.5 rounded-full border border-border bg-background px-2.5 text-xs font-semibold text-foreground hover:bg-muted sm:px-3 sm:text-sm"
             >
-              <ChatCircleText className="size-4" weight="duotone" aria-hidden="true" />
-              Viber
+              <ChatCircleText className="size-4 shrink-0" weight="duotone" aria-hidden="true" />
+              <span className="truncate">Viber</span>
             </button>
 
             <button
               type="button"
               onClick={handleCopyText}
-              className="pressable inline-flex min-h-11 items-center justify-center gap-1.5 rounded-full border border-border bg-background px-3 text-sm font-semibold text-foreground hover:bg-muted"
+              className="pressable inline-flex min-h-11 min-w-0 items-center justify-center gap-1.5 rounded-full border border-border bg-background px-2.5 text-xs font-semibold text-foreground hover:bg-muted sm:px-3 sm:text-sm"
             >
-              <Copy className="size-4" aria-hidden="true" />
-              Copy Text
+              <Copy className="size-4 shrink-0" aria-hidden="true" />
+              <span className="truncate">Copy Text</span>
             </button>
           </div>
 
@@ -194,20 +194,22 @@ export function QuoteExportDialog({
             <button
               type="button"
               onClick={handleCopyLink}
-              className="pressable inline-flex min-h-11 items-center justify-center gap-1.5 rounded-full border border-border bg-background px-3 text-sm font-semibold text-foreground hover:bg-muted"
+              className="pressable inline-flex min-h-11 min-w-0 items-center justify-center gap-1.5 rounded-full border border-border bg-background px-2.5 text-xs font-semibold text-foreground hover:bg-muted sm:px-3 sm:text-sm"
             >
-              <LinkIcon className="size-4" weight="bold" aria-hidden="true" />
-              Copy Link
+              <LinkIcon className="size-4 shrink-0" weight="bold" aria-hidden="true" />
+              <span className="truncate">Copy Link</span>
             </button>
 
             <button
               type="button"
               disabled={downloadingPng}
               onClick={() => setShowPngPreview((prev) => !prev)}
-              className="pressable inline-flex min-h-11 items-center justify-center gap-1.5 rounded-full border border-border bg-background px-3 text-sm font-semibold text-foreground hover:bg-muted"
+              className="pressable inline-flex min-h-11 min-w-0 items-center justify-center gap-1.5 rounded-full border border-border bg-background px-2.5 text-xs font-semibold text-foreground hover:bg-muted sm:px-3 sm:text-sm"
             >
-              <ImageIcon className="size-4" aria-hidden="true" />
-              {showPngPreview ? "Hide PNG Card" : "Quote Card PNG"}
+              <ImageIcon className="size-4 shrink-0" aria-hidden="true" />
+              <span className="truncate">
+                {showPngPreview ? "Hide PNG Card" : "Quote Card PNG"}
+              </span>
             </button>
           </div>
 
@@ -238,7 +240,7 @@ export function QuoteExportDialog({
           )}
 
           {/* Compact Text Preview */}
-          <pre className="max-h-44 overflow-y-auto rounded-xl border border-border bg-background p-3 text-xs leading-relaxed whitespace-pre-wrap text-muted-foreground">
+          <pre className="max-h-44 max-w-full min-w-0 overflow-x-auto overflow-y-auto rounded-xl border border-border bg-background p-3 text-xs leading-relaxed break-words whitespace-pre-wrap [overflow-wrap:anywhere] text-muted-foreground">
             {getQuoteText()}
           </pre>
         </div>

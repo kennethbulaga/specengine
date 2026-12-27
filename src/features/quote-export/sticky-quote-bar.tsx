@@ -62,7 +62,7 @@ export function StickyQuoteBar({
             type="button"
             onClick={onCustomize}
             aria-label="Customize parts"
-            className="pressable inline-flex min-h-10 items-center gap-1.5 rounded-full border border-border bg-background px-3.5 text-xs font-semibold text-foreground hover:bg-muted sm:min-h-11 sm:text-sm"
+            className="pressable inline-flex min-h-11 items-center gap-1.5 rounded-full border border-border bg-background px-3.5 text-xs font-semibold text-foreground hover:bg-muted sm:text-sm"
           >
             <SlidersHorizontal className="size-3.5 sm:size-4" weight="bold" aria-hidden="true" />
             <span>Swap</span>
@@ -71,7 +71,7 @@ export function StickyQuoteBar({
           <button
             type="button"
             onClick={onExport}
-            className="pressable inline-flex min-h-10 items-center gap-1.5 rounded-full bg-primary px-4 text-xs font-semibold text-primary-foreground hover:bg-primary/90 sm:min-h-11 sm:px-5 sm:text-sm"
+            className="pressable inline-flex min-h-11 items-center gap-1.5 rounded-full bg-primary px-4 text-xs font-semibold text-primary-foreground hover:bg-primary/90 sm:px-5 sm:text-sm"
           >
             <PaperPlaneTilt className="size-3.5 sm:size-4" weight="fill" aria-hidden="true" />
             Get Quote
