@@ -24,6 +24,7 @@ const TOC_ITEMS = [
   { id: "solver", num: "02", label: "Deterministic Solver Math" },
   { id: "compatibility", num: "03", label: "2-Layer Compatibility" },
   { id: "setup", num: "04", label: "White-Label Setup Manual" },
+  { id: "production", num: "05", label: "Production Integration Paths" },
 ] as const;
 
 const LAYER_1_RULES = [
@@ -534,6 +535,101 @@ export default function DocsPage() {
                     </p>
                   </li>
                 </ol>
+              </section>
+
+              {/* 05: Production Integration Paths */}
+              <section id="production" className="scroll-mt-20 space-y-5">
+                <div className="space-y-1">
+                  <span className="font-mono text-xs text-muted-foreground">
+                    05
+                  </span>
+                  <h2 className="font-heading text-2xl font-semibold tracking-[-0.025em] text-foreground sm:text-3xl">
+                    Production Integration Paths
+                  </h2>
+                </div>
+
+                <p className="text-sm leading-[1.7] text-muted-foreground sm:text-base">
+                  The solver in{" "}
+                  <code className="font-mono text-xs text-foreground">
+                    src/engine/
+                  </code>{" "}
+                  takes a single input: a Zod-validated{" "}
+                  <code className="font-mono text-xs text-foreground">
+                    CatalogPart[]
+                  </code>{" "}
+                  array. Moving from the static demo catalog to a live PC shop
+                  only changes where that array comes from and where the final
+                  quote goes.
+                </p>
+
+                <dl className="divide-y divide-border border-t-2 border-foreground border-b">
+                  <div className="space-y-1 py-4">
+                    <dt className="font-heading text-sm font-semibold text-foreground">
+                      1. Google Sheets + Facebook Messenger (Small &amp; Mid
+                      Shops)
+                    </dt>
+                    <dd className="text-sm leading-[1.65] text-muted-foreground">
+                      Staff keep updating prices and stock in their existing
+                      Google Sheet. A server loader fetches the published CSV
+                      feed every 5 minutes (or via a manual sync webhook),
+                      normalizes rows with{" "}
+                      <code className="font-mono text-xs text-foreground">
+                        src/lib/catalog-import.ts
+                      </code>
+                      , and serves the quote builder on a shop subdomain such as{" "}
+                      <code className="font-mono text-xs text-foreground">
+                        quote.yourshop.com
+                      </code>
+                      . Link it in your Facebook bio and Messenger Instant
+                      Reply; orders still close in Messenger with the itemized
+                      quote card.
+                    </dd>
+                  </div>
+                  <div className="space-y-1 py-4">
+                    <dt className="font-heading text-sm font-semibold text-foreground">
+                      2. Existing Storefront (WooCommerce, Shopify, or Custom
+                      Web)
+                    </dt>
+                    <dd className="text-sm leading-[1.65] text-muted-foreground">
+                      Add a thin adapter that maps in-stock products from the
+                      WooCommerce REST API or Shopify Storefront API into{" "}
+                      <code className="font-mono text-xs text-foreground">
+                        CatalogPart[]
+                      </code>
+                      . Host{" "}
+                      <code className="font-mono text-xs text-foreground">
+                        /builder
+                      </code>{" "}
+                      on a subdomain or embed it inside an existing PC Builder
+                      page, then swap or pair the Messenger button with a
+                      multi-item cart URL so buyers add all 8 compatible parts
+                      to checkout in one click.
+                    </dd>
+                  </div>
+                  <div className="space-y-1 py-4">
+                    <dt className="font-heading text-sm font-semibold text-foreground">
+                      3. Multi-Branch POS (Loyverse, ERPNext, or Custom SQL)
+                    </dt>
+                    <dd className="text-sm leading-[1.65] text-muted-foreground">
+                      A POS tracks SKU, Cash/SRP price, and quantity per branch,
+                      not hardware specs like TDP, GPU length, or PCIe 8-pin
+                      connectors. Split storage into two tables: a shared{" "}
+                      <code className="font-mono text-xs text-foreground">
+                        hardware_specs
+                      </code>{" "}
+                      dictionary (~300 to 500 common PH parts) and a{" "}
+                      <code className="font-mono text-xs text-foreground">
+                        shop_inventory
+                      </code>{" "}
+                      table synced from the POS every 5 to 15 minutes. Join both
+                      tables per branch and pass the result directly to{" "}
+                      <code className="font-mono text-xs text-foreground">
+                        solveBudgetBuilds()
+                      </code>
+                      .
+                    </dd>
+                  </div>
+                </dl>
               </section>
             </article>
 
