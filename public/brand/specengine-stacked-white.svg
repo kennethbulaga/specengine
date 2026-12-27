@@ -1,0 +1,19 @@
+<svg fill="#ffffff" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 340" width="520" height="340" role="img" aria-labelledby="title"><title>SpecEngine stacked logo</title>
+  <title id="title">SpecEngine stacked logo</title>
+  <g id="symbol" fill="#ffffff" transform="translate(132, 0)">
+    <path d="M 64 36 H 216 V 72 H 76 V 110 H 132 L 96 146 H 64 L 40 122 V 60 Z"/>
+    <path d="M 192 220 H 40 V 184 H 180 V 146 H 124 L 160 110 H 192 L 216 134 V 196 Z"/>
+  </g>
+  <g id="wordmark" fill="#ffffff" transform="translate(53.62, 189.52) scale(0.68)">
+    <path d="M 51 86 V 98 H 24 A 12 12 0 0 0 24 122 H 30 A 24 24 0 0 1 30 170 H 3 V 158 H 30 A 12 12 0 0 0 30 134 H 24 A 24 24 0 0 1 24 86 Z"/>
+    <path fill-rule="evenodd" d="M 67 86 H 93 A 26 26 0 0 1 93 138 H 80 V 170 H 67 Z M 80 98 V 126 H 93 A 14 14 0 0 0 93 98 Z"/>
+    <path d="M 130 86 H 178 V 98 H 143 V 122 H 171 V 134 H 143 V 158 H 178 V 170 H 130 Z"/>
+    <path d="M 246 113 H 233 A 15 15 0 0 0 203 113 V 143 A 15 15 0 0 0 233 143 H 246 A 28 28 0 0 1 190 143 V 113 A 28 28 0 0 1 246 113 Z"/>
+    <path d="M 259 86 H 307 V 98 H 272 V 122 H 300 V 134 H 272 V 158 H 307 V 170 H 259 Z"/>
+    <path d="M 321 86 H 335 L 364 148 V 86 H 377 V 170 H 363 L 334 108 V 170 H 321 Z"/>
+    <path d="M 448 114 H 435 A 16 16 0 0 0 403 114 V 142 A 16 16 0 0 0 435 142 V 137 H 420 V 125 H 448 V 142 A 29 29 0 0 1 390 142 V 114 A 29 29 0 0 1 448 114 Z"/>
+    <path d="M 462 86 H 475 V 170 H 462 Z"/>
+    <path d="M 489 86 H 503 L 532 148 V 86 H 545 V 170 H 531 L 502 108 V 170 H 489 Z"/>
+    <path d="M 559 86 H 607 V 98 H 572 V 122 H 600 V 134 H 572 V 158 H 607 V 170 H 559 Z"/>
+  </g>
+</svg>

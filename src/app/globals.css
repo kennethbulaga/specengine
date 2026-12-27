@@ -1,0 +1,268 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: "Allo", -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", system-ui, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --font-heading: "Allo", -apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", system-ui, sans-serif;
+  --color-status-ok: var(--status-ok);
+  --color-status-warn: var(--status-warn);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.2);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.4);
+  --radius-4xl: calc(var(--radius) * 2.8);
+}
+
+:root {
+  /* Apple.com Open White Canvas (#FFFFFF) + Alternating Bands (#F5F5F7 / #1D1D1F) */
+  --background: #ffffff;
+  --foreground: #1d1d1f;
+  --card: #ffffff;
+  --card-foreground: #1d1d1f;
+  --popover: #ffffff;
+  --popover-foreground: #1d1d1f;
+
+  /* Primary Accent — Titanium Sapphire (dynamically reskinned per shop via --primary) */
+  --primary: #1b5cff;
+  --primary-foreground: #ffffff;
+
+  --secondary: #f5f5f7;
+  --secondary-foreground: #1d1d1f;
+  --muted: #f5f5f7;
+  --muted-foreground: #6e6e73;
+  --accent: #f5f5f7;
+  --accent-foreground: #1d1d1f;
+
+  /* Restrained Apple semantic status */
+  --status-ok: #1d8348;
+  --status-warn: #b45309;
+  --destructive: #d70015;
+
+  /* Crisp Apple Hairlines */
+  --border: rgba(0, 0, 0, 0.09);
+  --input: rgba(0, 0, 0, 0.16);
+  --ring: #0071e3;
+
+  --chart-1: oklch(0.517 0.175 256.4);
+  --chart-2: oklch(0.527 0.154 150.1);
+  --chart-3: oklch(0.542 0.007 286.0);
+  --chart-4: oklch(0.666 0.179 58.3);
+  --chart-5: oklch(0.230 0.003 285.8);
+
+  --radius: 0.625rem;
+  /* Emil Kowalski custom strong curves */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+
+  --sidebar: oklch(1 0 0);
+  --sidebar-foreground: oklch(0.230 0.003 285.8);
+  --sidebar-primary: var(--primary);
+  --sidebar-primary-foreground: var(--primary-foreground);
+  --sidebar-accent: oklch(0.931 0.005 264.5);
+  --sidebar-accent-foreground: oklch(0.230 0.003 285.8);
+  --sidebar-border: oklch(0.862 0.006 286.0);
+  --sidebar-ring: var(--ring);
+}
+
+.dark {
+  --background: oklch(0.195 0.003 285.8);
+  --foreground: oklch(0.968 0.002 264.5);
+  --card: oklch(0.230 0.003 285.8);
+  --card-foreground: oklch(0.968 0.002 264.5);
+  --popover: oklch(0.230 0.003 285.8);
+  --popover-foreground: oklch(0.968 0.002 264.5);
+
+  --primary: oklch(0.553 0.194 256.8);
+  --primary-foreground: oklch(1 0 0);
+
+  --secondary: oklch(0.285 0.005 285.8);
+  --secondary-foreground: oklch(0.968 0.002 264.5);
+  --muted: oklch(0.285 0.005 285.8);
+  --muted-foreground: oklch(0.712 0.008 286.0);
+  --accent: oklch(0.285 0.005 285.8);
+  --accent-foreground: oklch(0.968 0.002 264.5);
+
+  --status-ok: oklch(0.696 0.170 162.5);
+  --status-warn: oklch(0.769 0.188 70.1);
+  --destructive: oklch(0.704 0.191 22.2);
+
+  --border: oklch(0.340 0.005 286.0);
+  --input: oklch(0.340 0.005 286.0);
+  --ring: oklch(0.675 0.178 251.5);
+
+  --chart-1: oklch(0.675 0.178 251.5);
+  --chart-2: oklch(0.696 0.170 162.5);
+  --chart-3: oklch(0.712 0.008 286.0);
+  --chart-4: oklch(0.769 0.188 70.1);
+  --chart-5: oklch(0.968 0.002 264.5);
+
+  --sidebar: oklch(0.230 0.003 285.8);
+  --sidebar-foreground: oklch(0.968 0.002 264.5);
+  --sidebar-primary: var(--primary);
+  --sidebar-primary-foreground: var(--primary-foreground);
+  --sidebar-accent: oklch(0.285 0.005 285.8);
+  --sidebar-accent-foreground: oklch(0.968 0.002 264.5);
+  --sidebar-border: oklch(0.340 0.005 286.0);
+  --sidebar-ring: var(--ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  html {
+    @apply font-sans;
+    font-optical-sizing: auto;
+    -webkit-tap-highlight-color: transparent;
+    -webkit-text-size-adjust: 100%;
+    overscroll-behavior: none;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    overscroll-behavior: none;
+    text-underline-offset: 4px;
+  }
+
+  ::selection {
+    background-color: color-mix(in oklch, var(--primary) 18%, transparent);
+    color: var(--foreground);
+  }
+
+  input,
+  textarea {
+    caret-color: var(--primary);
+  }
+
+  /* Prevent iOS Safari auto-zoom on form focus without disabling user zoom */
+  input,
+  textarea,
+  select {
+    font-size: 16px;
+  }
+
+  /* Eliminate 300ms double-tap zoom delay on interactive controls */
+  button,
+  a,
+  [role="button"] {
+    touch-action: manipulation;
+  }
+
+  /* Prevent accidental text selection / callout on long-press of controls */
+  button,
+  [role="button"] {
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-touch-callout: none;
+  }
+}
+
+@keyframes stepReveal {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.99);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@layer utilities {
+  .step-reveal {
+    animation: stepReveal 240ms var(--ease-out) both;
+  }
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Solid opaque elevated surface (zero backdrop-blur for Messenger IAB & 60fps mobile) */
+  .surface-floating {
+    background-color: var(--card);
+    box-shadow: 0 -4px 20px oklch(0 0 0 / 6%), 0 8px 24px oklch(0 0 0 / 8%);
+  }
+
+  .dark .surface-floating {
+    box-shadow: 0 -4px 20px oklch(0 0 0 / 28%), 0 8px 24px oklch(0 0 0 / 36%);
+  }
+
+  /* CSS-only tactile press feedback (Emil Kowalski: 150ms strong ease-out, never transition: all) */
+  .pressable {
+    transition: transform 150ms var(--ease-out), background-color 160ms ease, color 160ms ease, border-color 160ms ease;
+  }
+
+  .pressable:active {
+    transform: scale(0.97);
+  }
+
+  /* Inner scrollable containers (drawers, sheets) that keep local bounce without chaining */
+  .sheet-scroll {
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+
+  /* Safe-area bottom padding for sticky bars and drawer footers */
+  .safe-bottom {
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+
+  /* Hide native scrollbars on horizontal chip rails */
+  .no-scrollbar {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pressable {
+    transition: none;
+  }
+  .pressable:active {
+    transform: none;
+  }
+  .step-reveal {
+    animation: none;
+  }
+}
