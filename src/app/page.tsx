@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { BranchTrustStrip } from "@/features/storefront/branch-trust-strip";
 import { EngineHero } from "@/features/storefront/engine-hero";
+import { EngineHow } from "@/features/storefront/engine-how";
 import { EngineManual } from "@/features/storefront/engine-manual";
 import { StoreHeader } from "@/features/storefront/store-header";
 import { SITE_URL } from "@/lib/site-url";
@@ -57,6 +58,7 @@ export default function HomePage() {
       />
       <StoreHeader />
       <EngineHero />
+      <EngineHow />
       <EngineManual />
       <BranchTrustStrip />
     </div>

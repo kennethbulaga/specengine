@@ -7,9 +7,9 @@ import {
 import { ACTIVE_CATALOG, ACTIVE_STORE } from "@/config/active-store";
 
 const ENGINE_STATS = [
-  { value: `${ACTIVE_CATALOG.length}`, label: "In-stock PH parts" },
-  { value: "2-Layer", label: "Compatibility checks" },
-  { value: "243", label: "Budget-sweep invariants" },
+  { value: `${ACTIVE_CATALOG.length}`, label: "Sample in-stock parts" },
+  { value: "Every build", label: "Checked for compatibility" },
+  { value: "Same budget", label: "Same three builds" },
   { value: "3 Tiers", label: "Strict · Balanced · Best" },
 ] as const;
 
@@ -25,9 +25,9 @@ export function EngineHero() {
             </h1>
 
             <p className="mx-auto max-w-2xl text-base leading-[1.6] text-muted-foreground sm:text-[21px] sm:leading-[1.48]">
-              A deterministic PC quote engine for local shops. Buyers enter a
-              budget, compare three compatible in-stock builds, and send an
-              itemized quote card to Messenger.
+              A PC quote engine for local shops. Buyers enter a budget,
+              compare three compatible in-stock builds, and send an itemized
+              quote card to Messenger.
             </p>
 
             <div className="flex flex-wrap items-center justify-center gap-6 pt-2">

@@ -104,6 +104,26 @@ export function EngineManual() {
             <CaretRight className="size-4" weight="bold" aria-hidden="true" />
           </Link>
         </div>
+
+        {/* Shop-owner CTA */}
+        <div className="flex flex-col justify-between gap-4 border-t-2 border-foreground pt-6 sm:flex-row sm:items-center">
+          <div className="space-y-1">
+            <h3 className="font-heading text-xl font-semibold tracking-[-0.025em] text-foreground">
+              Run a PC shop?
+            </h3>
+            <p className="text-sm text-muted-foreground">
+              Send me your pricelist and I will set this up with your branding.
+            </p>
+          </div>
+          <a
+            href="https://kennethbulaga.co"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="pressable inline-flex min-h-11 shrink-0 items-center justify-center rounded-full bg-primary px-6 text-sm font-semibold text-primary-foreground hover:bg-primary/90"
+          >
+            Ask for shop setup
+          </a>
+        </div>
       </div>
     </section>
   );
