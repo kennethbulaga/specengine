@@ -5,9 +5,18 @@ import { BranchTrustStrip } from "@/features/storefront/branch-trust-strip";
 import { StoreHeader } from "@/features/storefront/store-header";
 
 export const metadata: Metadata = {
-  title: "Quote Engine — SpecEngine",
+  title: "Quote Engine",
   description:
-    "Enter your peso budget to compare three verified, in-stock PC builds and send a ready-to-assemble quote card to Messenger.",
+    "Enter a peso budget to compare three verified, in-stock PC builds and send a ready-to-assemble quote card to Messenger.",
+  alternates: {
+    canonical: "/builder",
+  },
+  openGraph: {
+    title: "Quote Engine | SpecEngine",
+    description:
+      "Enter a peso budget to compare three verified, in-stock PC builds and send a ready-to-assemble quote card to Messenger.",
+    url: "/builder",
+  },
 };
 
 export default function BuilderPage() {

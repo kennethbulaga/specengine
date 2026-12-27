@@ -5,9 +5,18 @@ import { BranchTrustStrip } from "@/features/storefront/branch-trust-strip";
 import { StoreHeader } from "@/features/storefront/store-header";
 
 export const metadata: Metadata = {
-  title: "Documentation — SpecEngine",
+  title: "Documentation",
   description:
     "How SpecEngine structures its 3-tier quote funnel, deterministic Pareto solver math, 2-layer hardware compatibility checks, and white-label setup.",
+  alternates: {
+    canonical: "/docs",
+  },
+  openGraph: {
+    title: "Documentation | SpecEngine",
+    description:
+      "How SpecEngine structures its 3-tier quote funnel, deterministic Pareto solver math, 2-layer hardware compatibility checks, and white-label setup.",
+    url: "/docs",
+  },
 };
 
 const TOC_ITEMS = [

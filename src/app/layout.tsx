@@ -4,6 +4,7 @@ import type { CSSProperties } from "react";
 import { NuqsAdapter } from "nuqs/adapters/next/app";
 import { Toaster } from "@/components/ui/sonner";
 import { ACTIVE_STORE } from "@/config/active-store";
+import { IS_PREVIEW_DEPLOYMENT, SITE_URL } from "@/lib/site-url";
 import "./globals.css";
 
 export const viewport: Viewport = {
@@ -17,13 +18,45 @@ export const viewport: Viewport = {
   ],
 };
 
+const DEFAULT_TITLE = "SpecEngine | Deterministic PC Quote Engine";
+const DEFAULT_DESCRIPTION =
+  "Enter a peso budget to compare three compatible PC builds from in-stock Cash and SRP parts, then send a quote card to Messenger.";
+
 export const metadata: Metadata = {
-  metadataBase: new URL(
-    process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
-  ),
-  title: "SpecEngine — Deterministic PC Quote Engine",
-  description:
-    "Enter a peso budget to compare three compatible PC builds from in-stock Cash and SRP parts, then send a shareable quote card to Messenger.",
+  metadataBase: new URL(SITE_URL),
+  applicationName: "SpecEngine",
+  title: {
+    default: DEFAULT_TITLE,
+    template: "%s | SpecEngine",
+  },
+  description: DEFAULT_DESCRIPTION,
+  authors: [{ name: "Kenneth Bulaga", url: "https://github.com/kennethbulaga" }],
+  creator: "Kenneth Bulaga",
+  openGraph: {
+    type: "website",
+    locale: "en_PH",
+    siteName: "SpecEngine",
+    url: SITE_URL,
+    title: DEFAULT_TITLE,
+    description: DEFAULT_DESCRIPTION,
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: DEFAULT_TITLE,
+    description: DEFAULT_DESCRIPTION,
+  },
+  robots: IS_PREVIEW_DEPLOYMENT
+    ? { index: false, follow: false }
+    : {
+        index: true,
+        follow: true,
+        googleBot: {
+          index: true,
+          follow: true,
+          "max-image-preview": "large",
+          "max-snippet": -1,
+        },
+      },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
