@@ -1,3 +1,11 @@
+<p align="left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./public/brand/specengine-horizontal-white.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./public/brand/specengine-horizontal-black.svg" />
+    <img alt="SpecEngine" src="./public/brand/specengine-horizontal-black.svg" height="44" />
+  </picture>
+</p>
+
 # SpecEngine
 
 Deterministic 3-tier PC budget solver and white-label quote storefront for local PC shops.
