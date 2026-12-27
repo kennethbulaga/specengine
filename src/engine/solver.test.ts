@@ -147,15 +147,15 @@ describe("Layer 1 & Layer 2 Compatibility Rules", () => {
   it("enforces PSU wattage >= ceil((cpuTdp + gpuTgp + 120) * 1.35)", () => {
     const power = calculatePowerSummary({
       cpu: findPart("cpu-r5-5600"),
-      gpu: findPart("gpu-rx7700xt"),
+      gpu: findPart("gpu-rtx4070-super"),
       psu: findPart("psu-550w-entry"),
     });
-    expect(power.estimatedWatts).toBe(65 + 245 + 120);
-    expect(power.recommendedPsuWatts).toBe(Math.ceil(430 * 1.35));
+    expect(power.estimatedWatts).toBe(65 + 250 + 120);
+    expect(power.recommendedPsuWatts).toBe(Math.ceil(435 * 1.35));
 
     const result = checkCompatibility(
       makeBaseBuild({
-        gpu: findPart("gpu-rx7700xt"),
+        gpu: findPart("gpu-rtx4070-super"),
         psu: findPart("psu-550w-entry"),
       }),
     );
@@ -261,12 +261,12 @@ describe("2-Stage Deterministic Solver", () => {
     });
     expect(office35k.tiers[0].parts.gpu).toBeUndefined();
 
-    const gaming50k = generateThreeTiers(ACTIVE_CATALOG, {
-      budget: 50000,
+    const gaming75k = generateThreeTiers(ACTIVE_CATALOG, {
+      budget: 75000,
       scope: "system_unit",
       useCase: "gaming",
     });
-    expect(gaming50k.tiers[2].parts.gpu?.id).toBe("gpu-rx7700xt");
+    expect(gaming75k.tiers[2].parts.gpu?.id).toBe("gpu-rx7700xt");
   });
 
   it("reports affectedSlots, 20mm GPU tight-fit warning, directional balance, and normalized weights", () => {
@@ -280,8 +280,8 @@ describe("2-Stage Deterministic Solver", () => {
 
     const tightFit = checkCompatibility(
       makeBaseBuild({
-        gpu: findPart("gpu-rx7700xt"), // 280mm
-        case: findPart("case-darkflash-dk150"), // 290mm -> 10mm margin
+        gpu: findPart("gpu-rtx4070-super"), // 324mm
+        case: findPart("case-tecware-forge-m"), // 330mm -> 6mm margin
         psu: findPart("psu-750w-gold"),
       }),
     );
@@ -316,11 +316,11 @@ describe("2-Stage Deterministic Solver", () => {
     }
   });
 
-  it("passes full ₱15k–₱80k (₱2.5k steps) × 3 scopes × 3 useCases budget-sweep invariants", () => {
+  it("passes full ₱20k–₱140k (₱5k steps) × 3 scopes × 3 useCases budget-sweep invariants", () => {
     const scopes: BuildScope[] = ["system_unit", "with_monitor", "full_set"];
     const useCases: UseCase[] = ["gaming", "productivity", "office"];
 
-    for (let budget = 15000; budget <= 80000; budget += 2500) {
+    for (let budget = 20000; budget <= 140000; budget += 5000) {
       for (const scope of scopes) {
         for (const useCase of useCases) {
           const result = generateThreeTiers(ACTIVE_CATALOG, {

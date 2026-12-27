@@ -113,7 +113,7 @@ export function PricelistClient() {
                 enterKeyHint="search"
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
-                placeholder="Search Ryzen, RTX 4060, DDR5, 1TB NVMe..."
+                placeholder="Search Ryzen, RTX 5060, DDR5, 1TB NVMe..."
                 aria-label="Search parts"
                 className="h-11 w-full rounded-full border border-input bg-[#f5f5f7] pr-10 pl-10 text-sm text-foreground outline-none transition-colors focus-visible:border-ring focus-visible:bg-background focus-visible:ring-2 focus-visible:ring-ring/25"
               />

@@ -3,36 +3,36 @@ import { CaretRight } from "@phosphor-icons/react/dist/ssr";
 
 const SAMPLE_USE_CASES = [
   {
-    budget: "₱20,000",
+    budget: "₱30,000",
     scope: "System Unit · Office",
     title: "School, Zoom & Everyday Office",
     summary:
       "Ryzen APU starter with fast NVMe SSD for online classes, Canva, and 20+ browser tabs.",
-    href: "/builder?budget=20000&scope=system_unit&useCase=office&ready=1",
+    href: "/builder?budget=30000&scope=system_unit&useCase=office&ready=1",
   },
   {
-    budget: "₱35,000",
+    budget: "₱60,000",
     scope: "System Unit · Gaming",
     title: "1080p Esports & AAA Gaming",
     summary:
-      "Dedicated RX/RTX graphics built for 144+ FPS Valorant, Dota 2, and 1080p High modern titles.",
-    href: "/builder?budget=35000&scope=system_unit&useCase=gaming&ready=1",
+      "Dedicated RTX 50-series graphics built for 144+ FPS Valorant, Dota 2, and 1080p High modern titles.",
+    href: "/builder?budget=60000&scope=system_unit&useCase=gaming&ready=1",
   },
   {
-    budget: "₱45,000",
+    budget: "₱75,000",
     scope: "Full Set · Gaming",
     title: "Complete Plug-and-Play Desk Set",
     summary:
       "Matched system unit plus IPS monitor, keyboard, mouse, and headset in a single quote.",
-    href: "/builder?budget=45000&scope=full_set&useCase=gaming&ready=1",
+    href: "/builder?budget=75000&scope=full_set&useCase=gaming&ready=1",
   },
   {
-    budget: "₱70,000",
+    budget: "₱115,000",
     scope: "System Unit · Creator",
     title: "AM5 Flagship Editing & 1440p",
     summary:
       "DDR5 platform and high-tier GPU for 4K video exports, 3D rendering, and 1440p high-refresh gaming.",
-    href: "/builder?budget=70000&scope=system_unit&useCase=productivity&ready=1",
+    href: "/builder?budget=115000&scope=system_unit&useCase=productivity&ready=1",
   },
 ] as const;
 

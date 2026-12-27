@@ -3,7 +3,7 @@
 import type { BuildScope, PriceMode, UseCase } from "@/data/schemas";
 import { cn } from "@/lib/utils";
 
-const BUDGET_PRESETS = [20000, 25000, 35000, 50000, 70000];
+const BUDGET_PRESETS = [30000, 45000, 60000, 85000, 120000];
 
 const SCOPES: { value: BuildScope; label: string }[] = [
   { value: "system_unit", label: "System Unit" },

@@ -22,9 +22,9 @@ describe("plain-English capabilities & quick upgrades", () => {
     expect(cap.rows[1].verdict.toLowerCase()).toContain("not for heavy");
   });
 
-  it("describes a mid-range RTX 4060 build as high-refresh esports and 1080p High AAA", () => {
+  it("describes a mid-range RTX 5060 build as high-refresh esports and 1080p High AAA", () => {
     const res = generateThreeTiers(phDemoCatalog, {
-      budget: 38000,
+      budget: 65000,
       scope: "system_unit",
       useCase: "gaming",
     });

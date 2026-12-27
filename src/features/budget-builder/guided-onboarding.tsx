@@ -17,11 +17,11 @@ import { formatPhp } from "@/lib/format-quote";
 import { cn } from "@/lib/utils";
 
 const BUDGET_PRESETS = [
-  { value: 20000, label: "₱20k", hint: "Starter" },
-  { value: 25000, label: "₱25k", hint: "Everyday" },
-  { value: 35000, label: "₱35k", hint: "Popular" },
-  { value: 50000, label: "₱50k", hint: "High-FPS" },
-  { value: 70000, label: "₱70k", hint: "Flagship" },
+  { value: 30000, label: "₱30k", hint: "Starter" },
+  { value: 45000, label: "₱45k", hint: "Everyday" },
+  { value: 60000, label: "₱60k", hint: "Popular" },
+  { value: 85000, label: "₱85k", hint: "High-FPS" },
+  { value: 120000, label: "₱120k", hint: "Flagship" },
 ] as const;
 
 const USE_CASE_OPTIONS: {

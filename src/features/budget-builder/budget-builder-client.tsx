@@ -47,7 +47,7 @@ export function BudgetBuilderClient() {
     useActiveCatalog();
   const [budget, setBudget] = useQueryState(
     "budget",
-    parseAsInteger.withDefault(35000),
+    parseAsInteger.withDefault(60000),
   );
   const [scope, setScope] = useQueryState(
     "scope",
