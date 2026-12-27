@@ -86,7 +86,7 @@ export function EngineHero() {
 
                 <div className="space-y-2.5 text-sm">
                   <div className="ml-auto max-w-[88%] rounded-2xl rounded-br-sm bg-foreground px-3.5 py-2 text-background">
-                    Boss pa-quote 35k gaming pc, yung kaya Valorant &amp; GTA V
+                    Boss pa-quote 35k gaming pc, yung kaya Valorant &amp; GTA 6
                   </div>
                   <div className="max-w-[88%] rounded-2xl rounded-bl-sm bg-background px-3.5 py-2 text-foreground">
                     Wait sir check ko muna pricelist natin, system unit lang po

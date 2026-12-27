@@ -33,7 +33,7 @@ const USE_CASE_OPTIONS: {
   {
     value: "gaming",
     title: "Gaming & Esports",
-    subtitle: "Valorant, Dota 2, GTA V, and smooth 1080p–1440p gaming.",
+    subtitle: "Valorant, Dota 2, GTA 6, and smooth 1080p–1440p gaming.",
     icon: GameController,
   },
   {

@@ -105,14 +105,14 @@ export function describeBuildCapabilities(
     };
   } else if (gpuTier === 2) {
     aaa = {
-      label: "Modern AAA (GTA V / Cyberpunk)",
+      label: "Modern AAA (GTA 6 / Cyberpunk)",
       verdict: "1080p High settings",
       detail: "Smooth dedicated GPU graphics",
       tone: "great",
     };
   } else if (gpuTier === 1) {
     aaa = {
-      label: "Modern AAA (GTA V / Elden Ring)",
+      label: "Modern AAA (GTA 6 / Elden Ring)",
       verdict: "1080p Medium–High",
       detail: "Solid entry dedicated GPU",
       tone: "good",
