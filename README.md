@@ -1,9 +1,5 @@
 <p align="left">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./public/brand/specengine-horizontal-white.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./public/brand/specengine-horizontal-black.svg" />
-    <img alt="SpecEngine" src="./public/brand/specengine-horizontal-black.svg" height="44" />
-  </picture>
+  <img alt="SpecEngine" src="./src/app/icon.svg" width="44" height="44" />
 </p>
 
 # SpecEngine
